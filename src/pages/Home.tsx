@@ -52,17 +52,17 @@ export function Home() {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-white pb-28">
+    <div className="min-h-screen bg-white pb-28 dark:bg-gray-900">
       <Header />
       
       {/* Search Bar */}
       <div className="px-5 pt-8">
         <div className="flex gap-3">
-          <div className="flex flex-1 items-center gap-4 rounded-[20px] bg-white px-5 py-4 shadow-[0px_4px_19px_rgba(0,0,0,0.15)]">
-            <Search className="h-6 w-6 text-gray-400" />
-            <span className="font-roboto text-lg font-medium text-[#3c2f2f]">Search</span>
+          <div className="flex flex-1 items-center gap-4 rounded-[20px] bg-white px-5 py-4 shadow-[0px_4px_19px_rgba(0,0,0,0.15)] dark:bg-gray-800 dark:shadow-none">
+            <Search className="h-6 w-6 text-gray-400 dark:text-gray-500" />
+            <span className="font-roboto text-lg font-medium text-[#3c2f2f] dark:text-gray-200">Search</span>
           </div>
-          <button className="flex h-[60px] w-[60px] items-center justify-center rounded-[20px] bg-[#ef2a39] shadow-[0px_4px_19px_rgba(0,0,0,0.15)] transition-transform active:scale-95">
+          <button className="flex h-[60px] w-[60px] items-center justify-center rounded-[20px] bg-[#ef2a39] shadow-[0px_4px_19px_rgba(0,0,0,0.15)] transition-transform active:scale-95 dark:shadow-none">
             <SlidersHorizontal className="h-6 w-6 text-white" />
           </button>
         </div>
@@ -78,8 +78,8 @@ export function Home() {
               className={cn(
                 "h-[50px] whitespace-nowrap rounded-[20px] px-7 font-inter text-base font-medium transition-all",
                 selectedCategory === category
-                  ? "bg-[#ef2a39] text-white shadow-[0px_10px_18px_-1px_rgba(0,0,0,0.25)]"
-                  : "bg-gray-100 text-[#6a6a6a]"
+                  ? "bg-[#ef2a39] text-white shadow-[0px_10px_18px_-1px_rgba(0,0,0,0.25)] dark:shadow-none"
+                  : "bg-gray-100 text-[#6a6a6a] dark:bg-gray-800 dark:text-gray-400"
               )}
             >
               {category}
@@ -94,7 +94,7 @@ export function Home() {
           <Card
             key={burger.id}
             onClick={() => navigate(`/product/${burger.id}`)}
-            className="relative cursor-pointer overflow-hidden rounded-[20px] border-0 bg-white p-0 shadow-[0px_6px_17px_rgba(0,0,0,0.13)] transition-shadow hover:shadow-lg"
+            className="relative cursor-pointer overflow-hidden rounded-[20px] border-0 bg-white p-0 shadow-[0px_6px_17px_rgba(0,0,0,0.13)] transition-shadow hover:shadow-lg dark:bg-gray-800 dark:shadow-none"
           >
             {/* Heart Icon */}
             <button 
@@ -103,7 +103,7 @@ export function Home() {
               }}
               className="absolute right-3 top-[156px] z-10 transition-transform active:scale-90"
             >
-              <Heart className="h-6 w-6 text-gray-400 hover:fill-red-500 hover:text-red-500" />
+              <Heart className="h-6 w-6 text-gray-400 hover:fill-red-500 hover:text-red-500 dark:text-gray-500" />
             </button>
             
             {/* Burger Image */}
@@ -117,17 +117,17 @@ export function Home() {
             
             {/* Content */}
             <div className="px-3 pb-4 pt-2">
-              <h3 className="mb-0 font-roboto text-base font-semibold leading-tight text-[#3c2f2f]">
+              <h3 className="mb-0 font-roboto text-base font-semibold leading-tight text-[#3c2f2f] dark:text-gray-100">
                 {burger.name}
               </h3>
-              <p className="mb-3 font-roboto text-base font-normal leading-tight text-[#3c2f2f]">
+              <p className="mb-3 font-roboto text-base font-normal leading-tight text-[#3c2f2f] dark:text-gray-300">
                 {burger.subtitle}
               </p>
               
               {/* Rating */}
               <div className="flex items-center gap-1.5">
                 <Star className="h-4 w-4 fill-[#fbbf24] text-[#fbbf24]" />
-                <span className="font-roboto text-base font-medium text-[#3c2f2f]">{burger.rating}</span>
+                <span className="font-roboto text-base font-medium text-[#3c2f2f] dark:text-gray-200">{burger.rating}</span>
               </div>
             </div>
           </Card>

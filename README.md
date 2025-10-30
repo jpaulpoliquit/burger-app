@@ -15,6 +15,7 @@ This project was showcased at **UXPH 2025 Manila** to demonstrate modern UI/UX p
 - 👤 **User Profile** - Manage personal information and preferences
 - 💬 **Customer Support** - Live chat support for order assistance
 - ❤️ **Favorites** - Save and access favorite burgers
+- 🌙 **Dark Mode** - Full dark mode support with theme persistence
 
 ## Tech Stack
 
@@ -100,7 +101,7 @@ This project is inspired by modern food delivery app designs with a focus on:
 - [ ] Payment gateway integration
 - [ ] Order history functionality
 - [ ] Push notifications
-- [ ] Dark mode support
+- [ ] Custom theme colors (beyond light/dark)
 
 ## License
 
